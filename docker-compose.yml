@@ -1,0 +1,14 @@
+services:
+  app:
+    build:
+      context: .
+      args:
+        INSTALL_ML: ${INSTALL_ML:-false}
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - ./models:/app/models:ro
+    restart: unless-stopped
