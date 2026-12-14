@@ -1,0 +1,6 @@
+-r ../backend/requirements-ml.txt
+pandas>=2.0
+nlpaug>=1.1
+nltk>=3.8
+sacremoses
+sentencepiece

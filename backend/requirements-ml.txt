@@ -1,0 +1,6 @@
+# Enables the fine-tuned RoBERTa classifier and sentence-transformer retrieval.
+-r requirements.txt
+torch>=2.2
+transformers>=4.44
+tokenizers>=0.19
+sentence-transformers>=3.0
